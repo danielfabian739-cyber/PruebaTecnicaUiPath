@@ -1,0 +1,9 @@
+{
+  "Version": "1.0",
+  "IncludeWorkflows": [
+    "Main.xaml",
+    "LecturaParametros.xaml",
+    "BusquedaWeb.xaml",
+    "NavegacionLinksWeb.xaml"
+  ]
+}

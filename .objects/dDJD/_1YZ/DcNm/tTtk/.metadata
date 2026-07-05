@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Automatización robótica…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "tTtkoJROM0iiX8U-Bs1adQ",
+  "Reference": "9d-31GmENU6Yf3EcGnAghQ/tTtkoJROM0iiX8U-Bs1adQ",
+  "ParentRef": "9d-31GmENU6Yf3EcGnAghQ/DcNm6xvuXkeEPOgCmdssvQ",
+  "Created": "2026-07-04T21:30:05.6758917Z",
+  "Updated": "2026-07-04T21:30:05.6758917Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

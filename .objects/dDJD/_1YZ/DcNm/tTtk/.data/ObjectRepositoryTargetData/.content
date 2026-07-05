@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="drDFM_uIwEySisDQ2g0Wcw" Reference="9d-31GmENU6Yf3EcGnAghQ/tTtkoJROM0iiX8U-Bs1adQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="es.wikipedia.org/wiki/Automatizaci%C3%B3n_rob%C3%B3tica_de_procesos" DesignTimeRectangle="344, 226, 586, 41" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='mw-page-title-main' parentid='firstHeading' tag='SPAN' /&gt;" Guid="e258c9fa-2378-414f-9652-2d78ba932edb" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Automatización robótica de procesos - Wikipedia, la enciclopedia libre' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="e5c510f64f2b186da7aa532f60188d5a.jpg" xmlns="">0Es-TBwzPq06aPdJXaHigCA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

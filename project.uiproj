@@ -1,0 +1,6 @@
+{
+  "Name": "Main",
+  "ProjectType": "Process",
+  "Description": "Contiene todas las soluciones del proceso Prueba Tecnica RPA",
+  "MainFile": "Main.xaml"
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="nfaBVtbhE0ShdNNyq1yn1w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="es.wikipedia.org/w/index.php" DesignTimeRectangle="900, 130, 89, 40" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='searchform' tag='BUTTON' /&gt;" Guid="0fd9ef45-ffe8-403e-a63b-8c3c4279d847" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Resultados de la búsqueda para «Robotic process automation» - Wikipedia, la enciclopedia libre' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="d82161c4916228a195b7cda13e63fe74.jpg" xmlns="">0oHrIFl6UpUK4u58Ry_nJiA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="NiDLle3EX0iM0vlZFIj_vw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="es.wikipedia.org/wiki/Wikipedia:Portada" DesignTimeRectangle="396, 130, 506, 40" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='searchInput' tag='INPUT' /&gt;" Guid="c99fc515-5782-4484-b72c-da734f27d95d" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Wikipedia, la enciclopedia libre' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="3ff51244cba0f68f801791321962b418.jpg" xmlns="">0fqBvYhEcxk6qz1dLRbZdhA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">SetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

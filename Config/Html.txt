@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Envío Correo Proceso</title>
+</head>
+
+<body style="margin:0;padding:20px;background:#f5f5f5;font-family:Arial,Helvetica,sans-serif;">
+
+<table align="center" width="650" cellpadding="0" cellspacing="0" style="background:#ffffff;border-radius:8px;border:1px solid #dddddd;">
+
+    <tr>
+        <td style="background:#b71c1c;padding:25px;text-align:center;color:white;">
+            <h1 style="margin:0;">Proceso Ejecutado</h1>
+        </td>
+    </tr>
+
+    <tr>
+        <td style="padding:30px;">
+
+            <h2 style="color:#c62828;margin-top:0;">
+                Ejecución finalizada correctamente
+            </h2>
+
+            <p style="font-size:15px;color:#444444;line-height:1.7;">
+                Se informa que el proceso automático ha finalizado de manera satisfactoria.
+            </p>
+
+            <p style="font-size:15px;color:#444444;line-height:1.7;">
+                La información fue procesada correctamente y los resultados fueron generados según las reglas establecidas.
+            </p>
+
+            <div style="background:#ffebee;border-left:6px solid #d32f2f;padding:15px;margin-top:20px;">
+
+                <strong style="color:#b71c1c;">
+                    Estado del proceso
+                </strong>
+
+                <p style="margin-top:10px;color:#444444;">
+                    ✔ El proceso se ejecutó exitosamente sin presentar errores.
+                </p>
+
+            </div>
+
+            <p style="margin-top:30px;font-size:13px;color:#777777;">
+                Este correo fue generado automáticamente por un proceso RPA. Por favor, no responda a este mensaje.
+            </p>
+
+        </td>
+    </tr>
+
+    <tr>
+        <td style="background:#b71c1c;color:white;text-align:center;padding:15px;font-size:12px;">
+            Automatización RPA
+        </td>
+    </tr>
+
+</table>
+
+</body>
+</html>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Buscar",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "8t8luzhtW0iXdrNQea0w9A",
+  "Reference": "9d-31GmENU6Yf3EcGnAghQ/8t8luzhtW0iXdrNQea0w9A",
+  "ParentRef": "9d-31GmENU6Yf3EcGnAghQ/DcNm6xvuXkeEPOgCmdssvQ",
+  "Created": "2026-07-04T21:19:46.7079435Z",
+  "Updated": "2026-07-04T21:19:46.7079435Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
